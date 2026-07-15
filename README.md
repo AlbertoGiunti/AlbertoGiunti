@@ -33,16 +33,6 @@ My recent work spans **spiking neural networks for event-based gesture recogniti
 
 ---
 
-### 🚀 Featured Projects
-
-- **🍳 [Procedural Mistake Detection in Egocentric Videos](https://github.com/AlbertoGiunti/aml-2025-mistake-detection)** — Vision-based error recognition on the CaptainCook4D dataset: EgoVLP feature extraction, step-level baselines (MLP / Transformer / LSTM), ActionFormer localization, Hungarian matching against Task Graphs, and a GNN fusing video + graph evidence.
-- **🔒 Neuromorphic Computer Vision** *(private · under NDA)* — Real-time gesture recognition with spiking neural networks (SNN) on ultra-low-power, event-based vision hardware. Research project @ PoliTo.
-- **🦾 [Instance-Centric Grasping](https://github.com/AlbertoGiunti/instance-centric-grasping)** — End-to-end grasping pipeline for a Franka Panda arm in ROS2 Humble + Gazebo, using ICGNet for grasp-pose prediction from point clouds and MoveIt2 for collision-free planning, with an automated success-rate evaluation framework.
-- **🍄 [ShroomCognition — Edge AI Mushroom Classifier](https://github.com/AlbertoGiunti/tiny_hack/tree/main/10-ShroomCognition)** — 24h TinyML hackathon: a quantized CNN that tells edible from poisonous mushrooms **fully on-device** on an Arduino Nicla Vision. Trained with Focoos on 50 species, exported to ONNX and flashed via Zant, wrapped in an offline React app + Express/SQLite backend for one-tap scans and real-time results.
-- **🎯 [Randomization in the Pusher Environment](https://github.com/AlbertoGiunti/project-sim2real-rialti-giunti-gjinaj)** — Domain randomization in the MuJoCo Pusher environment with SAC (and SAC vs PPO comparison) to improve policy robustness and sim-to-real transfer.
-
----
-
 ## 🛠️ Tech Stack
 
 ### Languages
