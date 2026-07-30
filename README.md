@@ -2,7 +2,7 @@
 
 🧠 **AI & Data Analytics** M.Sc. student @PoliTo | 👁️ Computer Vision · 🤖 Robot Learning · 🎮 Reinforcement Learning
 
-🥋 **Judo athlete & certified instructor** — forged by 16 years on the tatami, following the principle of *Jū* (柔), the way of flexibility and adaptability
+🥋 **Judo athlete & certified instructor**, forged by 16 years on the tatami, following the principle of *Jū* (柔), the way of flexibility and adaptability
 
 📍 **Italy** (Prato → Turin)
 
@@ -16,7 +16,7 @@
 
 ### 🔬 What I Do
 
-🎓 **M.Sc. in Computer Engineering — Artificial Intelligence & Data Analytics @ Politecnico di Torino** (2024 → 2027). I work mainly in **computer vision and deep learning** — from egocentric video understanding to robotic perception and neuromorphic, event-based vision — and I like taking models out of the notebook and onto real hardware.
+🎓 **M.Sc. in Computer Engineering - Artificial Intelligence & Data Analytics @ Politecnico di Torino** (2024 → 2027). I work mainly in **computer vision and deep learning** (from egocentric video understanding to robotic perception and neuromorphic, event-based vision), and I like taking models out of the notebook and onto real hardware.
 
 My recent work spans **spiking neural networks for event-based gesture recognition**, **vision-based procedural understanding** in egocentric video, **instance-centric robotic grasping**, and **reinforcement learning with domain randomization** for sim-to-real transfer. Earlier, as a **Junior Software Engineer @ Codeguru**, I built Python prototypes integrating LLMs into web information-retrieval workflows and shipped front-end interfaces with Vue.js / Nuxt.js.
 
