@@ -2,9 +2,7 @@
 
 🧠 **AI & Data Analytics** M.Sc. student @PoliTo | 👁️ Computer Vision · 🤖 Robot Learning · 🎮 Reinforcement Learning
 
-🥋 **Judo athlete & certified instructor**, forged by 16 years on the tatami, following the principle of *Jū* (柔), the way of flexibility and adaptability
-
-📍 **Italy** (Prato → Turin)
+📍 **Lausanne, Switzerland** (Prato → Turin → Lausanne)
 
 <p align="left">
   📧 <a href="mailto:alberto@giunti.me">alberto@giunti.me</a>
@@ -16,16 +14,18 @@
 
 ### 🔬 What I Do
 
+🔬 **Visiting student & M.Sc. thesis researcher @ EPFL LASA** (Sep 2026 → Mar 2027), advised by Prof. Aude Billard and Prof. Giuseppe Averta, working on **visuo-tactile dexterous manipulation** on a real anthropomorphic hand.
+
 🎓 **M.Sc. in Computer Engineering - Artificial Intelligence & Data Analytics @ Politecnico di Torino** (2024 → 2027). I work mainly in **computer vision and deep learning** (from egocentric video understanding to robotic perception and neuromorphic, event-based vision), and I like taking models out of the notebook and onto real hardware.
 
-My recent work spans **spiking neural networks for event-based gesture recognition**, **vision-based procedural understanding** in egocentric video, **instance-centric robotic grasping**, and **reinforcement learning with domain randomization** for sim-to-real transfer. Earlier, as a **Junior Software Engineer @ Codeguru**, I built Python prototypes integrating LLMs into web information-retrieval workflows and shipped front-end interfaces with Vue.js / Nuxt.js.
+My thesis researches visuo-tactile integration for grasping and in-hand repositioning, including forecasting future tactile maps of a tactile glove from proprioception and tactile state. My recent work also spans **spiking neural networks for event-based gesture recognition**, **vision-based procedural understanding** in egocentric video, **instance-centric robotic grasping**, and **reinforcement learning with domain randomization** for sim-to-real transfer. Earlier, as a **Junior Software Engineer @ Codeguru**, I built Python prototypes integrating LLMs into web information-retrieval workflows and shipped front-end interfaces with Vue.js / Nuxt.js.
 
 ---
 
 ### 🛠️ Technical Focus Areas
 
 - **👁️ Computer Vision & Deep Learning**: video understanding, action recognition, event-based / neuromorphic vision
-- **🦾 Robot Learning & Autonomous Systems**: ROS2 grasping pipelines, motion planning, sim-to-real transfer
+- **🦾 Robot Learning & Autonomous Systems**: visuo-tactile dexterous manipulation, ROS2 grasping pipelines, motion planning, sim-to-real transfer
 - **🎮 Reinforcement Learning**: policy robustness, domain randomization, SAC / PPO
 - **🤖 LLMs & Applied AI**: LLM-powered pipelines for information retrieval and automation
 - **📊 Big Data & Data Analytics**: large-scale data processing and analysis
